@@ -1,0 +1,14 @@
+Membaca file: C:\Users\LENOVO\Downloads\Lamaran\PT Dwara Artha Digital\Latihan\sample data PLN.xlsx
+Jumlah baris awal: 102, jumlah kolom: 29
+Data quality report disimpan di: C:\Users\LENOVO\Downloads\Lamaran\PT Dwara Artha Digital\Latihan\data_quality_report.txt
+[INFO] Kolom identifier dipaksa jadi teks: ['idpel', 'nik', 'npwp', 'kd_keperluan', 'id_run', 'unitupi', 'unitap', 'unitup', 'nomor_sk']
+[INFO] 35 nilai npwp='0' disamakan dengan kosong
+[INFO] 4 nilai desil_nasional=0 disamakan dengan kosong
+[INFO] 11 kolom teks dirapikan (trim + uppercase)
+[INFO] Kolom numerik dikonversi: ['daya', 'pemkwh', 'rpptl', 'tahun', 'bulan', 'desil_nasional']
+[INFO] 'bda_periode' & 'thbllap' diubah ke tipe tanggal
+[INFO] Kolom 'periode_sk' dirapikan (tetap teks)
+[INFO] Kolom 'nomor_sk' dirapikan (newline & spasi ganda dihapus)
+[INFO] 0 baris duplicate exact dihapus
+Jumlah baris akhir: 102
+File hasil cleaning disimpan di: C:\Users\LENOVO\Downloads\Lamaran\PT Dwara Artha Digital\Latihan\sample data PLN_clean.xlsx

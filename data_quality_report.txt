@@ -1,0 +1,46 @@
+============================================================
+DATA QUALITY REPORT - sample data PLN.xlsx
+============================================================
+Total baris  : 102
+Total kolom  : 29
+Periode      : 202302 s/d 202505
+
+------------------------------------------------------------
+MISSING VALUE PER KOLOM
+------------------------------------------------------------
+- nik                 :     15  ( 14.7%)
+- npwp                :     57  ( 55.9%)
+- bda_periode         :     48  ( 47.1%)
+- desil_nasional      :     48  ( 47.1%)
+- nomor_sk            :     80  ( 78.4%)
+- periode_sk          :     80  ( 78.4%)
+
+------------------------------------------------------------
+DUPLICATE
+------------------------------------------------------------
+- Duplicate exact row: 0
+- Duplicate berdasarkan key ['idpel', 'thbllap', 'sumber_lap']: 0
+
+------------------------------------------------------------
+NOTASI ILMIAH / TIPE CAMPURAN PADA KOLOM IDENTIFIER
+------------------------------------------------------------
+
+------------------------------------------------------------
+KONSISTENSI KODE WILAYAH (1 kode harus -> 1 nama)
+------------------------------------------------------------
+- unitupi: konsisten
+- unitap: konsisten
+- unitup: konsisten
+
+------------------------------------------------------------
+KONSISTENSI thbllap VS bulan
+------------------------------------------------------------
+- Baris tidak konsisten: 0
+
+------------------------------------------------------------
+NILAI TIDAK MASUK AKAL & OUTLIER (IQR)
+------------------------------------------------------------
+- pemkwh negatif: 0, pemkwh = 0: 0
+- daya <= 0: 0
+- Outlier pemkwh: 9 baris di luar rentang wajar (-125-302)
+- Outlier rpptl: 14 baris di luar rentang wajar (-122105-264787)
